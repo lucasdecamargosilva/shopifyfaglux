@@ -1138,9 +1138,10 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
                 inlineBtn.classList.add('pl-fx');
                 if (!document.getElementById('pl-fx-css')) {
                     const st = document.createElement('style'); st.id = 'pl-fx-css';
-                    st.textContent = '.q-btn-inline-provador.pl-fx{background:#004785!important;color:#fff!important;border:0!important;border-radius:0!important;height:55px!important;min-height:55px!important;font-family:Lato,sans-serif!important;font-size:14px!important;font-weight:600!important;letter-spacing:2.8px!important;text-transform:uppercase!important;margin:0 0 12px 0!important;box-shadow:none!important;display:flex!important;align-items:center;justify-content:center;gap:8px;max-width:100%}'
-                        + '.q-btn-inline-provador.pl-fx *{color:#fff!important;fill:#fff!important;font-size:inherit!important;letter-spacing:inherit!important}'
-                        + '.q-btn-inline-provador.pl-fx:hover{background:#003563!important}';
+                    st.textContent = '.q-btn-inline-provador.pl-fx{background:transparent!important;color:#004785!important;border:2px solid #004785!important;border-radius:0!important;height:55px!important;min-height:55px!important;font-family:Lato,sans-serif!important;font-size:14px!important;font-weight:600!important;letter-spacing:2.8px!important;text-transform:uppercase!important;margin:0 0 4px 0!important;box-shadow:none!important;display:flex!important;align-items:center;justify-content:center;gap:8px;max-width:100%}'
+                        + '.q-btn-inline-provador.pl-fx *{color:#004785!important;fill:#004785!important;font-size:inherit!important;letter-spacing:inherit!important}'
+                        + '.q-btn-inline-provador.pl-fx + .qty-cart{margin-top:8px!important}'
+                        + '.q-btn-inline-provador.pl-fx:hover{background:rgba(0,71,133,.06)!important}';
                     document.head.appendChild(st);
                 }
                 const fxSize = function () {
