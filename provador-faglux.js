@@ -1134,6 +1134,22 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
             if (fxQty && fxQty.parentNode) {
                 nativeBuyButton = fxQty.querySelector('.enj-add-to-cart-btn') || nativeBuyButton;
                 fxQty.parentNode.insertBefore(inlineBtn, fxQty);
+                // 20/12/2026 (Lucas): mesmo formato e cor do "Adicionar ao carrinho" da FagLux.
+                inlineBtn.classList.add('pl-fx');
+                if (!document.getElementById('pl-fx-css')) {
+                    const st = document.createElement('style'); st.id = 'pl-fx-css';
+                    st.textContent = '.q-btn-inline-provador.pl-fx{background:#004785!important;color:#fff!important;border:0!important;border-radius:0!important;height:55px!important;min-height:55px!important;font-family:Lato,sans-serif!important;font-size:14px!important;font-weight:600!important;letter-spacing:2.8px!important;text-transform:uppercase!important;margin:0 0 12px 0!important;box-shadow:none!important;display:flex!important;align-items:center;justify-content:center;gap:8px;max-width:100%}'
+                        + '.q-btn-inline-provador.pl-fx *{color:#fff!important;fill:#fff!important;font-size:inherit!important;letter-spacing:inherit!important}'
+                        + '.q-btn-inline-provador.pl-fx:hover{background:#003563!important}';
+                    document.head.appendChild(st);
+                }
+                const fxSize = function () {
+                    const cart = fxQty.querySelector('.enj-add-to-cart-btn');
+                    if (!cart) return;
+                    const w = Math.round(cart.getBoundingClientRect().right - fxQty.getBoundingClientRect().left);
+                    if (w > 100) inlineBtn.style.setProperty('width', w + 'px', 'important');
+                };
+                fxSize(); setTimeout(fxSize, 800); window.addEventListener('resize', fxSize);
                 return true;
             }
 
