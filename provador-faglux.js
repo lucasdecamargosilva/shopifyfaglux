@@ -835,7 +835,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
                     <!-- Persistent header (all steps) -->
                     <div id="q-header-provador">
                         <h1>Provador Virtual</h1>
-                        <img src="https://www.oticafaglux.com.br/cdn/shop/files/faglux-logo-transparente.png?width=360" alt="Ótica FagLux" style="height:96px;width:auto;display:block;margin:6px auto 0;background:transparent">
+                        <img src="https://www.oticafaglux.com.br/cdn/shop/files/faglux-logo-original-transparente-hd.png" alt="Ótica FagLux" style="height:96px;width:auto;display:block;margin:6px auto 0;background:transparent">
                     </div>
 
                     <!-- Main step -->
